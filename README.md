@@ -16,13 +16,17 @@ A self-directed project in a domain the author knows from payout operations: par
 |---|---|
 | SQL_GUIDE.md | Query guide, basic to advanced |
 | Partner-Ops-API.postman_collection.json | The Postman collection |
+| partner_ops.db | The practice database (SQLite), ready to query |
+| generate_data.py, schema.sql | Rebuild the database: `python3 generate_data.py` in an empty copy of this folder |
+| tsql_port.sql | The schema and advanced queries for SQL Server |
 | CASE_STUDY.md | The write-up, exported from the portfolio page |
 
 ## What is real, modeled or not verified
 
 | Topic | Status |
 |---|---|
-| Files missing from this repo | SQL_GUIDE.md refers to generate_data.py, schema.sql and partner_ops.db. The Postman work refers to a self-hosted mock server. None of these are in the portfolio's project folder, so the dataset and mock server cannot be rebuilt from this repo. If the originals exist elsewhere, the owner can add them. |
+| Not in this repo | The Postman mock server is not included. The database files were added on 26 December 2026 from the original project folder. |
+| Postman test scripts | Fixed on 26 December 2026. A variable called `data` clashed with a built-in name and stopped two scripts when run with Newman. All 10 requests now pass against a local mock that returns the collection's saved examples. |
 | Version mismatch to confirm | SQL_GUIDE.md says the queries ran on SQLite, while the portfolio card says SQL Server 2022. Which is accurate for the final version is for the owner to confirm. |
 | Fictional data | The partners, payouts and issues are invented for the exercise. |
 
